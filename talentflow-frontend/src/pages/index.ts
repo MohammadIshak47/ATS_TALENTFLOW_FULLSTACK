@@ -1,0 +1,16 @@
+export { LoginPage } from './LoginPage';
+export { DashboardPage } from './DashboardPage';
+export { JobsPage } from './JobsPage';
+export { PipelinePage } from './PipelinePage';
+export { AnalyticsPage } from './AnalyticsPage';
+export { InterviewsPage } from './InterviewsPage';
+export { JobBoardPage } from './JobBoardPage';
+export { ProfilePage } from './ProfilePage';
+export { NotificationsPage } from './NotificationsPage';
+export { CandidatesPage } from './CandidatesPage';
+export { AIMatchPage } from './AIMatchPage';
+export { AssessmentsPage } from './AssessmentsPage';
+export { CompanyPage } from './CompanyPage';
+export { BillingPage } from './BillingPage';
+export { ResumePage } from './ResumePage';
+export { SavedJobsPage } from './SavedJobsPage';
